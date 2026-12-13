@@ -1,7 +1,7 @@
 {
-  "versionCode": 6,
-  "versionName": "0.3.1",
-  "url": "https://raw.githubusercontent.com/AbhayDixitDev/Aura-Public-/main/releases/v0.3.1/AURA-0.3.1.apk",
-  "sha256": "a8b0df07cc08199893d033650b9a30565bfe77b52490057e648d964af95c3e48",
-  "notes": "Booster connects on any Wi-Fi; built-in Cloudflare Tunnel for a fixed link."
+  "versionCode": 7,
+  "versionName": "0.3.2",
+  "url": "https://raw.githubusercontent.com/AbhayDixitDev/Aura-Public-/main/releases/v0.3.2/AURA-0.3.2.apk",
+  "sha256": "878282024d562a700f9530746b682c232612c321006a59a0f93eefdf4d9eab11",
+  "notes": "Cloudflare quick link that keeps the same address; in-app setup guides for ngrok and Cloudflare."
 }
