@@ -1,7 +1,7 @@
 {
-  "versionCode": 7,
-  "versionName": "0.3.2",
-  "url": "https://raw.githubusercontent.com/AbhayDixitDev/Aura-Public-/main/releases/v0.3.2/AURA-0.3.2.apk",
-  "sha256": "878282024d562a700f9530746b682c232612c321006a59a0f93eefdf4d9eab11",
-  "notes": "Cloudflare quick link that keeps the same address; in-app setup guides for ngrok and Cloudflare."
+  "versionCode": 8,
+  "versionName": "0.3.3",
+  "url": "https://raw.githubusercontent.com/AbhayDixitDev/Aura-Public-/main/releases/v0.3.3/AURA-0.3.3.apk",
+  "sha256": "78cc7ddd373b38ec7806172f948ce2d981a4c0a539ed6c17e0d32fa4547a35ed",
+  "notes": "Text taps stay in the app in front; Booster survives updates; battery reminder."
 }
