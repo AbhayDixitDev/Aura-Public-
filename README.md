@@ -8,7 +8,8 @@ AURA turns an Android phone into an MCP (Model Context Protocol) server. AI agen
 
 | Version | File | Notes |
 |---|---|---|
-| **0.4.0 (latest)** | [AURA-0.4.0.apk](releases/v0.4.0/AURA-0.4.0.apk) | New tools: trending_topics, search_news, search_suggestions (Google/YouTube keywords for SEO and posts), fetch_url, on-phone video/audio editing (trim, mute, resize, caption, join, extract audio, thumbnail), phone_tune for a faster phone. AURA Booster keeps running after an update. |
+| **0.4.1 (latest)** | [AURA-0.4.1.apk](releases/v0.4.1/AURA-0.4.1.apk) | AURA Booster restarts without Wi-Fi through its own private debugging port (Wi-Fi is needed only once after a phone restart; switch on the Booster card). A stopped Booster restarts by itself within 20 s. After an update the public link keeps its usual address. |
+| 0.4.0 | [AURA-0.4.0.apk](releases/v0.4.0/AURA-0.4.0.apk) | New tools: trending_topics, search_news, search_suggestions (Google/YouTube keywords for SEO and posts), fetch_url, on-phone video/audio editing (trim, mute, resize, caption, join, extract audio, thumbnail), phone_tune for a faster phone. AURA Booster keeps running after an update. |
 | 0.3.13 | [AURA-0.3.13.apk](releases/v0.3.13/AURA-0.3.13.apk) | Screen control no longer drops in the middle of long tasks; drawn paths rest on the last point so games count the final cell; run_actions takes up to 1000 steps; all screenshots use one size. |
 | 0.3.12 | [AURA-0.3.12.apk](releases/v0.3.12/AURA-0.3.12.apk) | The agent screen wakes itself when the phone locks (apps no longer freeze or show black); the link reconnects to the same address when you switch between Wi-Fi and mobile data. |
 | 0.3.11 | [AURA-0.3.11.apk](releases/v0.3.11/AURA-0.3.11.apk) | The public link keeps the same address (if loca.lt hands out a temporary one, AURA switches back within minutes); screen control turns itself back on after Android stopped AURA; "Content Loading…" screens count as loading. |
@@ -27,7 +28,7 @@ AURA turns an Android phone into an MCP (Model Context Protocol) server. AI agen
 | 0.1.1 | [AURA-0.1.1.apk](releases/v0.1.1/AURA-0.1.1.apk) | Zero setup: automatic server, agent and public link. |
 | 0.1.0 (preview) | [AURA-0.1.0.apk](releases/v0.1.0/AURA-0.1.0.apk) | First preview |
 
-SHA-256 (0.4.0): `2dbc91370a35d2c07a1b1d4dd741fea2ea3e09ea1e0b60d93daff4b2cc1d3ed4`
+SHA-256 (0.4.1): `57278ff392f9eaa940786a99f83a6bbc57b672c1809144c06087ef765966775c`
 
 From 0.3.0 on, AURA updates itself from this page (Settings → Updates). Updates must be signed with the same key, or AURA refuses them.
 

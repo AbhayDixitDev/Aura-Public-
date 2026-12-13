@@ -1,7 +1,7 @@
 {
-  "versionCode": 19,
-  "versionName": "0.4.0",
-  "url": "https://raw.githubusercontent.com/AbhayDixitDev/Aura-Public-/main/releases/v0.4.0/AURA-0.4.0.apk",
-  "sha256": "2dbc91370a35d2c07a1b1d4dd741fea2ea3e09ea1e0b60d93daff4b2cc1d3ed4",
-  "notes": "New tools: trending topics, news search, SEO keyword suggestions, web page reader, video/audio editing, phone speed-up. Booster keeps running after updates."
+  "versionCode": 20,
+  "versionName": "0.4.1",
+  "url": "https://raw.githubusercontent.com/AbhayDixitDev/Aura-Public-/main/releases/v0.4.1/AURA-0.4.1.apk",
+  "sha256": "57278ff392f9eaa940786a99f83a6bbc57b672c1809144c06087ef765966775c",
+  "notes": "AURA Booster restarts by itself without Wi-Fi (until a phone restart) and survives updates; the public link waits for its usual address after an update."
 }
