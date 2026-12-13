@@ -1,7 +1,7 @@
 {
-  "versionCode": 26,
-  "versionName": "0.4.7",
-  "url": "https://raw.githubusercontent.com/AbhayDixitDev/Aura-Public-/main/releases/v0.4.7/AURA-0.4.7.apk",
-  "sha256": "3788317042f4ffc37ae90b04e7716bc0fb97286c46fed270aa3a8544fb0a9f7e",
-  "notes": "Your own tools now show in aura_status (owner_tools), so any AI chat can see and use them right away."
+  "versionCode": 27,
+  "versionName": "0.4.8",
+  "url": "https://raw.githubusercontent.com/AbhayDixitDev/Aura-Public-/main/releases/v0.4.8/AURA-0.4.8.apk",
+  "sha256": "e97f425f4dc000ca6566c7a10c51245443f72acda41e1333b4bb84445cbea7c9",
+  "notes": "Background mode fixes: the AI's screen no longer takes focus from your app, so your keyboard stops closing, blinking or getting stuck. Apps the AI uses are silent (switch in the Booster card) and sound normal again when you open them."
 }
