@@ -1,7 +1,7 @@
 {
-  "versionCode": 10,
-  "versionName": "0.3.5",
-  "url": "https://raw.githubusercontent.com/AbhayDixitDev/Aura-Public-/main/releases/v0.3.5/AURA-0.3.5.apk",
-  "sha256": "63bced9c92d033014f767c162861578e8e9905f3734c21b80f144d66b5b36dea",
-  "notes": "Fixes AURA Booster 'Stream closed'; localtunnel default link again."
+  "versionCode": 11,
+  "versionName": "0.3.6",
+  "url": "https://raw.githubusercontent.com/AbhayDixitDev/Aura-Public-/main/releases/v0.3.6/AURA-0.3.6.apk",
+  "sha256": "81c2fe0d45094bf4443097132d46a43457b8e59e61a740e063ec84a510a868c6",
+  "notes": "AURA Booster start fixes and diagnostics."
 }
