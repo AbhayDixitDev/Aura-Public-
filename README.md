@@ -8,13 +8,14 @@ AURA turns an Android phone into an MCP (Model Context Protocol) server. AI agen
 
 | Version | File | Notes |
 |---|---|---|
-| **0.3.0 (latest)** | [AURA-0.3.0.apk](releases/v0.3.0/AURA-0.3.0.apk) | **Auto-updates** (no more manual installs after this one), no more "Restricted setting" block for screen control, and a big speed pass: the AI can read and tap text in apps like Canva (on-device text recognition, English + Hindi), waits smartly for exports, and drags timeline clips reliably. Installs over older versions. |
+| **0.3.1 (latest)** | [AURA-0.3.1.apk](releases/v0.3.1/AURA-0.3.1.apk) | AURA Booster now connects on Wi-Fi networks that block discovery (fixes "Connecting to the phone…" getting stuck). **Built-in Cloudflare Tunnel**: a fixed link on your own domain with a free Cloudflare account (Setup → Tunnel configuration). 0.3.0 updates to this automatically. |
+| 0.3.0 | [AURA-0.3.0.apk](releases/v0.3.0/AURA-0.3.0.apk) | **Auto-updates** (no more manual installs after this one), no more "Restricted setting" block for screen control, and a big speed pass: the AI can read and tap text in apps like Canva (on-device text recognition, English + Hindi), waits smartly for exports, and drags timeline clips reliably. Installs over older versions. |
 | 0.2.0 | [AURA-0.2.0.apk](releases/v0.2.0/AURA-0.2.0.apk) | **AURA Booster**: the AI gets its own screen, so you keep using your phone, and it keeps working while the phone is locked. One-time setup on Wi-Fi, no PC, no extra app. Installs over older versions. |
 | 0.1.2 | [AURA-0.1.2.apk](releases/v0.1.2/AURA-0.1.2.apk) | Faster and more reliable actions (verified taps and typing, on-phone action plans, smart waits), downloads, and a safety net for payment, banking and messaging apps. Installs over 0.1.0 / 0.1.1. |
 | 0.1.1 | [AURA-0.1.1.apk](releases/v0.1.1/AURA-0.1.1.apk) | Zero setup: automatic server, agent and public link. |
 | 0.1.0 (preview) | [AURA-0.1.0.apk](releases/v0.1.0/AURA-0.1.0.apk) | First preview |
 
-SHA-256 (0.3.0): `28b42793f3cf38aca12410d02955ad957a875b949b80a5ac636a666d5343fd23`
+SHA-256 (0.3.1): `a8b0df07cc08199893d033650b9a30565bfe77b52490057e648d964af95c3e48`
 
 From 0.3.0 on, AURA updates itself from this page (Settings → Updates). Updates must be signed with the same key, or AURA refuses them.
 
