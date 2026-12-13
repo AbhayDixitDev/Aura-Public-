@@ -1,7 +1,7 @@
 {
-  "versionCode": 20,
-  "versionName": "0.4.1",
-  "url": "https://raw.githubusercontent.com/AbhayDixitDev/Aura-Public-/main/releases/v0.4.1/AURA-0.4.1.apk",
-  "sha256": "57278ff392f9eaa940786a99f83a6bbc57b672c1809144c06087ef765966775c",
-  "notes": "AURA Booster restarts by itself without Wi-Fi (until a phone restart) and survives updates; the public link waits for its usual address after an update."
+  "versionCode": 21,
+  "versionName": "0.4.2",
+  "url": "https://raw.githubusercontent.com/AbhayDixitDev/Aura-Public-/main/releases/v0.4.2/AURA-0.4.2.apk",
+  "sha256": "935227d5e74752b54716743e40499467910b42b58472d42395ee82a55d49e967",
+  "notes": "New: get_screen_text reads the screen without screenshots; skills (saved, reusable app plans + 14 built-in); web_search and wikipedia."
 }
