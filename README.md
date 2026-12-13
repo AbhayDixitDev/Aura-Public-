@@ -8,11 +8,12 @@ AURA turns an Android phone into an MCP (Model Context Protocol) server. AI agen
 
 | Version | File | Notes |
 |---|---|---|
-| **0.1.2 (latest)** | [AURA-0.1.2.apk](releases/v0.1.2/AURA-0.1.2.apk) | Faster and more reliable actions (verified taps and typing, on-phone action plans, smart waits), downloads, and a safety net for payment, banking and messaging apps. Installs over 0.1.0 / 0.1.1. |
+| **0.2.0 (latest)** | [AURA-0.2.0.apk](releases/v0.2.0/AURA-0.2.0.apk) | **AURA Booster**: the AI gets its own screen, so you keep using your phone, and it keeps working while the phone is locked. One-time setup on Wi-Fi, no PC, no extra app. Installs over older versions. |
+| 0.1.2 | [AURA-0.1.2.apk](releases/v0.1.2/AURA-0.1.2.apk) | Faster and more reliable actions (verified taps and typing, on-phone action plans, smart waits), downloads, and a safety net for payment, banking and messaging apps. Installs over 0.1.0 / 0.1.1. |
 | 0.1.1 | [AURA-0.1.1.apk](releases/v0.1.1/AURA-0.1.1.apk) | Zero setup: automatic server, agent and public link. |
 | 0.1.0 (preview) | [AURA-0.1.0.apk](releases/v0.1.0/AURA-0.1.0.apk) | First preview |
 
-SHA-256 (0.1.2): `c77a1577fe713d3836ba1156848c8fd324c67a60daab84f48948f2816ef6a96f`
+SHA-256 (0.2.0): `7e3e090031af221ab30cbdafb7eb8922fabc2645eb62a88eedba5b707e4f2268`
 
 > ⚠️ **Preview build.** It compiles and passes automated tests on a computer, but **has not yet been tested on a real phone**. It is signed with a debug key: fine for sideloading, but Android may warn when you install it.
 
@@ -24,6 +25,16 @@ SHA-256 (0.1.2): `c77a1577fe713d3836ba1156848c8fd324c67a60daab84f48948f2816ef6a9
    If the switch is greyed out ("Restricted setting"): **App info → ⋮ (top right) → Allow restricted settings**, then try again.
 
 The link runs on your phone's own internet. No account or token is needed. If the phone goes offline the link stops, and it comes back by itself when you're online again. AURA also restarts after a reboot. Keep the link private: it contains the agent's key.
+
+## AURA Booster (optional, recommended)
+
+Home → **AURA Booster** → **Set up**, while the phone is on Wi-Fi. AURA turns on Developer options and Wireless debugging and pairs with the phone itself. Type your PIN if Android asks. If it can't finish, a notification asks you for the 6-digit pairing code.
+
+After that:
+- The AI opens apps on its own hidden screen, so your screen stays yours. Tap **Watch the AI** to see it live.
+- The AI keeps working while your phone is locked.
+- After a reboot, Booster restarts by itself on a Wi-Fi network you used before.
+- To stop it: **Stop** on the same card.
 
 ## Safety
 
