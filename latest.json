@@ -1,0 +1,7 @@
+{
+  "versionCode": 5,
+  "versionName": "0.3.0",
+  "url": "https://raw.githubusercontent.com/AbhayDixitDev/Aura-Public-/main/releases/v0.3.0/AURA-0.3.0.apk",
+  "sha256": "28b42793f3cf38aca12410d02955ad957a875b949b80a5ac636a666d5343fd23",
+  "notes": "Auto-updates, screen control stays on (no Restricted setting block), and faster, smarter screen control with on-device text recognition."
+}
