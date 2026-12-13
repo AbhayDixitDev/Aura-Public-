@@ -1,7 +1,7 @@
 {
-  "versionCode": 25,
-  "versionName": "0.4.6",
-  "url": "https://raw.githubusercontent.com/AbhayDixitDev/Aura-Public-/main/releases/v0.4.6/AURA-0.4.6.apk",
-  "sha256": "bbc6b2e7734fd02dc930032e63e4564b7e0866b27a975e0b9fc0b92b47d4908e",
-  "notes": "Make your own tools: Settings > Tools > My tools > Add a tool. Name it, tell the AI what it does, and start the steps from a skill or a link. AIs see it at once; every step is still checked and asks you like normal."
+  "versionCode": 26,
+  "versionName": "0.4.7",
+  "url": "https://raw.githubusercontent.com/AbhayDixitDev/Aura-Public-/main/releases/v0.4.7/AURA-0.4.7.apk",
+  "sha256": "3788317042f4ffc37ae90b04e7716bc0fb97286c46fed270aa3a8544fb0a9f7e",
+  "notes": "Your own tools now show in aura_status (owner_tools), so any AI chat can see and use them right away."
 }
