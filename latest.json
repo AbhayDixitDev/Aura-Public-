@@ -1,7 +1,7 @@
 {
-  "versionCode": 22,
-  "versionName": "0.4.3",
-  "url": "https://raw.githubusercontent.com/AbhayDixitDev/Aura-Public-/main/releases/v0.4.3/AURA-0.4.3.apk",
-  "sha256": "4f89efb9e08fcd3f94b93a4d5f877aa7ea4ac0da948ba68205cf9a3f1854491a",
-  "notes": "New switch 'Show AI on my screen'. With it off the AI never touches your screen or keyboard; it can't take an app you are using."
+  "versionCode": 23,
+  "versionName": "0.4.4",
+  "url": "https://raw.githubusercontent.com/AbhayDixitDev/Aura-Public-/main/releases/v0.4.4/AURA-0.4.4.apk",
+  "sha256": "7d76607169e9a2c01324241cfc294549586a13f53169afb1ed35265d0bf18cae",
+  "notes": "Simpler app; new tools (voice-over, music control, alarms, image editor, post images, QR); the AI waits while you use the phone and never types into the wrong app."
 }
