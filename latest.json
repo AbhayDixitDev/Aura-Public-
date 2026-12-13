@@ -1,7 +1,7 @@
 {
-  "versionCode": 14,
-  "versionName": "0.3.9",
-  "url": "https://raw.githubusercontent.com/AbhayDixitDev/Aura-Public-/main/releases/v0.3.9/AURA-0.3.9.apk",
-  "sha256": "d869703257e322c636985e88bacb6c7fae5936b30c94b964ba762c7db781c5d9",
-  "notes": "AURA Booster keeps running when the phone blocks AURA in the background; the Wireless debugging pairing no longer expires."
+  "versionCode": 15,
+  "versionName": "0.3.10",
+  "url": "https://raw.githubusercontent.com/AbhayDixitDev/Aura-Public-/main/releases/v0.3.10/AURA-0.3.10.apk",
+  "sha256": "a47838921ca6b6bf0520299787081c4eb8e308991fe26384fbc5627bb37e760e",
+  "notes": "One card to let AURA run in the background: battery Unrestricted and your phone's Auto-start screen."
 }

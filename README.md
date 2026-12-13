@@ -8,7 +8,8 @@ AURA turns an Android phone into an MCP (Model Context Protocol) server. AI agen
 
 | Version | File | Notes |
 |---|---|---|
-| **0.3.9 (latest)** | [AURA-0.3.9.apk](releases/v0.3.9/AURA-0.3.9.apk) | AURA Booster no longer stops after a few minutes when the phone blocks AURA in the background, and the one-time pairing no longer expires after 7 days. |
+| **0.3.10 (latest)** | [AURA-0.3.10.apk](releases/v0.3.10/AURA-0.3.10.apk) | New "Let AURA run in the background" card: battery Unrestricted, and a button that opens your phone's Auto-start screen (Infinix/Tecno Phone Master, Xiaomi, Oppo, Vivo, Huawei). AURA Booster also keeps AURA from being put to sleep. |
+| 0.3.9 | [AURA-0.3.9.apk](releases/v0.3.9/AURA-0.3.9.apk) | AURA Booster no longer stops after a few minutes when the phone blocks AURA in the background, and the one-time pairing no longer expires after 7 days. |
 | 0.3.8 | [AURA-0.3.8.apk](releases/v0.3.8/AURA-0.3.8.apk) | AURA Booster starts again and keeps working after an update; "ready" checks and observe ignore the status bar; the public link keeps its address after restarts; tap_text picks the exact word; wait_for_text skips text fields; type_text never guesses a field. |
 | 0.3.6 | [AURA-0.3.6.apk](releases/v0.3.6/AURA-0.3.6.apk) | AURA Booster: setup keeps running when you leave the screen, the helper registers more reliably, and the card shows the exact reason if it can't start. |
 | 0.3.5 | [AURA-0.3.5.apk](releases/v0.3.5/AURA-0.3.5.apk) | Fixes AURA Booster "Stream closed". localtunnel is the default link again; the free Cloudflare quick link (no account) is one tap in Setup and falls back automatically if it can't connect. |
@@ -22,7 +23,7 @@ AURA turns an Android phone into an MCP (Model Context Protocol) server. AI agen
 | 0.1.1 | [AURA-0.1.1.apk](releases/v0.1.1/AURA-0.1.1.apk) | Zero setup: automatic server, agent and public link. |
 | 0.1.0 (preview) | [AURA-0.1.0.apk](releases/v0.1.0/AURA-0.1.0.apk) | First preview |
 
-SHA-256 (0.3.9): `d869703257e322c636985e88bacb6c7fae5936b30c94b964ba762c7db781c5d9`
+SHA-256 (0.3.10): `a47838921ca6b6bf0520299787081c4eb8e308991fe26384fbc5627bb37e760e`
 
 From 0.3.0 on, AURA updates itself from this page (Settings → Updates). Updates must be signed with the same key, or AURA refuses them.
 
