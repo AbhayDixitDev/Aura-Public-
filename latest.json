@@ -1,7 +1,7 @@
 {
-  "versionCode": 15,
-  "versionName": "0.3.10",
-  "url": "https://raw.githubusercontent.com/AbhayDixitDev/Aura-Public-/main/releases/v0.3.10/AURA-0.3.10.apk",
-  "sha256": "a47838921ca6b6bf0520299787081c4eb8e308991fe26384fbc5627bb37e760e",
-  "notes": "One card to let AURA run in the background: battery Unrestricted and your phone's Auto-start screen."
+  "versionCode": 16,
+  "versionName": "0.3.11",
+  "url": "https://raw.githubusercontent.com/AbhayDixitDev/Aura-Public-/main/releases/v0.3.11/AURA-0.3.11.apk",
+  "sha256": "81247b7410b250ce98e128f6d8ab0ac5a57c81a939cfa35bc2cb23d2b64942e9",
+  "notes": "The public link keeps the same address; screen control turns itself back on after AURA was stopped in the background."
 }
