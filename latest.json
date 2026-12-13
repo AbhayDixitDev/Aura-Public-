@@ -1,7 +1,7 @@
 {
-  "versionCode": 21,
-  "versionName": "0.4.2",
-  "url": "https://raw.githubusercontent.com/AbhayDixitDev/Aura-Public-/main/releases/v0.4.2/AURA-0.4.2.apk",
-  "sha256": "935227d5e74752b54716743e40499467910b42b58472d42395ee82a55d49e967",
-  "notes": "New: get_screen_text reads the screen without screenshots; skills (saved, reusable app plans + 14 built-in); web_search and wikipedia."
+  "versionCode": 22,
+  "versionName": "0.4.3",
+  "url": "https://raw.githubusercontent.com/AbhayDixitDev/Aura-Public-/main/releases/v0.4.3/AURA-0.4.3.apk",
+  "sha256": "4f89efb9e08fcd3f94b93a4d5f877aa7ea4ac0da948ba68205cf9a3f1854491a",
+  "notes": "New switch 'Show AI on my screen'. With it off the AI never touches your screen or keyboard; it can't take an app you are using."
 }
