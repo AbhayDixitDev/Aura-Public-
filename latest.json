@@ -1,7 +1,7 @@
 {
-  "versionCode": 17,
-  "versionName": "0.3.12",
-  "url": "https://raw.githubusercontent.com/AbhayDixitDev/Aura-Public-/main/releases/v0.3.12/AURA-0.3.12.apk",
-  "sha256": "aae812def7e279dfb20287e69e9629a16b256b1fabf3ab99ec30c97c5f9e18d6",
-  "notes": "Agent screen keeps working while the phone is locked; the link keeps its address when switching Wi-Fi and mobile data."
+  "versionCode": 18,
+  "versionName": "0.3.13",
+  "url": "https://raw.githubusercontent.com/AbhayDixitDev/Aura-Public-/main/releases/v0.3.13/AURA-0.3.13.apk",
+  "sha256": "806058ed67927b9036fd406ecf344e63d6a84724ac7089b117e892afdbf59339",
+  "notes": "Screen control no longer drops during long tasks; drawn paths count the last cell; batches up to 1000 steps."
 }
