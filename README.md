@@ -8,7 +8,8 @@ AURA turns an Android phone into an MCP (Model Context Protocol) server. AI agen
 
 | Version | File | Notes |
 |---|---|---|
-| **0.3.3 (latest)** | [AURA-0.3.3.apk](releases/v0.3.3/AURA-0.3.3.apk) | Safer text taps: tap_text / wait_for_text / read_screen stay inside the app in front and never touch the phone's Home/Back bar or status bar; they wait for a just-launched app to finish loading. AURA Booster restarts itself after updates (no Wi-Fi needed). Battery reminder on Home. |
+| **0.3.4 (latest)** | [AURA-0.3.4.apk](releases/v0.3.4/AURA-0.3.4.apk) | Correct "app in front" detection; text reading splits neighbouring buttons; AI agents can no longer see or touch the AURA app itself (approvals, connection key); switches once to the Cloudflare quick link that keeps its address. |
+| 0.3.3 | [AURA-0.3.3.apk](releases/v0.3.3/AURA-0.3.3.apk) | Safer text taps: tap_text / wait_for_text / read_screen stay inside the app in front and never touch the phone's Home/Back bar or status bar; they wait for a just-launched app to finish loading. AURA Booster restarts itself after updates (no Wi-Fi needed). Battery reminder on Home. |
 | 0.3.2 | [AURA-0.3.2.apk](releases/v0.3.2/AURA-0.3.2.apk) | **Free Cloudflare quick link that stays the same** across restarts and reboots (no account, no card). Step-by-step in-app setup for ngrok and Cloudflare with Open and Paste buttons. Older versions from 0.3.0 update automatically. |
 | 0.3.1 | [AURA-0.3.1.apk](releases/v0.3.1/AURA-0.3.1.apk) | AURA Booster now connects on Wi-Fi networks that block discovery (fixes "Connecting to the phone…" getting stuck). **Built-in Cloudflare Tunnel**: a fixed link on your own domain with a free Cloudflare account (Setup → Tunnel configuration). 0.3.0 updates to this automatically. |
 | 0.3.0 | [AURA-0.3.0.apk](releases/v0.3.0/AURA-0.3.0.apk) | **Auto-updates** (no more manual installs after this one), no more "Restricted setting" block for screen control, and a big speed pass: the AI can read and tap text in apps like Canva (on-device text recognition, English + Hindi), waits smartly for exports, and drags timeline clips reliably. Installs over older versions. |
@@ -17,7 +18,7 @@ AURA turns an Android phone into an MCP (Model Context Protocol) server. AI agen
 | 0.1.1 | [AURA-0.1.1.apk](releases/v0.1.1/AURA-0.1.1.apk) | Zero setup: automatic server, agent and public link. |
 | 0.1.0 (preview) | [AURA-0.1.0.apk](releases/v0.1.0/AURA-0.1.0.apk) | First preview |
 
-SHA-256 (0.3.3): `78cc7ddd373b38ec7806172f948ce2d981a4c0a539ed6c17e0d32fa4547a35ed`
+SHA-256 (0.3.4): `d597272a3034da70120fc3f268777c59be29dd054cda4e690888f3a5c836e895`
 
 From 0.3.0 on, AURA updates itself from this page (Settings → Updates). Updates must be signed with the same key, or AURA refuses them.
 

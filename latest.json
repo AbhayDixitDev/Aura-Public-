@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "0.3.3",
-  "url": "https://raw.githubusercontent.com/AbhayDixitDev/Aura-Public-/main/releases/v0.3.3/AURA-0.3.3.apk",
-  "sha256": "78cc7ddd373b38ec7806172f948ce2d981a4c0a539ed6c17e0d32fa4547a35ed",
-  "notes": "Text taps stay in the app in front; Booster survives updates; battery reminder."
+  "versionCode": 9,
+  "versionName": "0.3.4",
+  "url": "https://raw.githubusercontent.com/AbhayDixitDev/Aura-Public-/main/releases/v0.3.4/AURA-0.3.4.apk",
+  "sha256": "d597272a3034da70120fc3f268777c59be29dd054cda4e690888f3a5c836e895",
+  "notes": "Accurate foreground app; split merged text; AURA's own screen off-limits to agents; Cloudflare quick link."
 }
