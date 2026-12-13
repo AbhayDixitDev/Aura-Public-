@@ -1,7 +1,7 @@
 {
-  "versionCode": 18,
-  "versionName": "0.3.13",
-  "url": "https://raw.githubusercontent.com/AbhayDixitDev/Aura-Public-/main/releases/v0.3.13/AURA-0.3.13.apk",
-  "sha256": "806058ed67927b9036fd406ecf344e63d6a84724ac7089b117e892afdbf59339",
-  "notes": "Screen control no longer drops during long tasks; drawn paths count the last cell; batches up to 1000 steps."
+  "versionCode": 19,
+  "versionName": "0.4.0",
+  "url": "https://raw.githubusercontent.com/AbhayDixitDev/Aura-Public-/main/releases/v0.4.0/AURA-0.4.0.apk",
+  "sha256": "2dbc91370a35d2c07a1b1d4dd741fea2ea3e09ea1e0b60d93daff4b2cc1d3ed4",
+  "notes": "New tools: trending topics, news search, SEO keyword suggestions, web page reader, video/audio editing, phone speed-up. Booster keeps running after updates."
 }
