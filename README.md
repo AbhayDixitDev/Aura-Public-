@@ -8,10 +8,10 @@ AURA turns an Android phone into an MCP (Model Context Protocol) server. AI agen
 
 | Version | File | Notes |
 |---|---|---|
-| **0.1.1 (latest)** | [AURA-0.1.1.apk](releases/v0.1.1/AURA-0.1.1.apk) | Zero setup: automatic server, agent and public link. Installs over 0.1.0. |
+| **0.1.2 (latest)** | [AURA-0.1.2.apk](releases/v0.1.2/AURA-0.1.2.apk) | Zero setup: automatic server, agent and public link. Installs over 0.1.0. |
 | 0.1.0 (preview) | [AURA-0.1.0.apk](releases/v0.1.0/AURA-0.1.0.apk) | First preview |
 
-SHA-256 (0.1.1): `dd92836750033389bef524a9b543d99a47937730b1b1214855461cc44a45f28f`
+SHA-256 (0.1.2): `dd92836750033389bef524a9b543d99a47937730b1b1214855461cc44a45f28f`
 
 > ⚠️ **Preview build.** It compiles and passes automated tests on a computer, but **has not yet been tested on a real phone**. It is signed with a debug key: fine for sideloading, but Android may warn when you install it.
 
