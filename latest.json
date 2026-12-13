@@ -1,7 +1,7 @@
 {
-  "versionCode": 23,
-  "versionName": "0.4.4",
-  "url": "https://raw.githubusercontent.com/AbhayDixitDev/Aura-Public-/main/releases/v0.4.4/AURA-0.4.4.apk",
-  "sha256": "7d76607169e9a2c01324241cfc294549586a13f53169afb1ed35265d0bf18cae",
-  "notes": "Simpler app; new tools (voice-over, music control, alarms, image editor, post images, QR); the AI waits while you use the phone and never types into the wrong app."
+  "versionCode": 24,
+  "versionName": "0.4.5",
+  "url": "https://raw.githubusercontent.com/AbhayDixitDev/Aura-Public-/main/releases/v0.4.5/AURA-0.4.5.apk",
+  "sha256": "44443d67b35732cdea175135041c8da81820232b2a98a8e02e1f42b7bd86c14e",
+  "notes": "Write your own tool descriptions: in Settings > Tools, tap a tool, write what it does and when to use it, Save. Connected AIs get it at once. Reset to default restores the original. Also a search box for tools."
 }

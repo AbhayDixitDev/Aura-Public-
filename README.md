@@ -8,7 +8,8 @@ AURA turns an Android phone into an MCP (Model Context Protocol) server. AI agen
 
 | Version | File | Notes |
 |---|---|---|
-| **0.4.4 (latest)** | [AURA-0.4.4.apk](releases/v0.4.4/AURA-0.4.4.apk) | Simpler Home and Settings. New tools: speak_text, make_voiceover, media_control, set_alarm, set_timer, flashlight, edit_image, make_post_image, qr_code. The AI waits while you use the phone (OWNER_ACTIVE), stops if the app changes (FOREGROUND_CHANGED), never acts in your AI chat app, re-checks text before Send; agent-screen screenshots no longer black; deep links report screen_changed. |
+| **0.4.5 (latest)** | [AURA-0.4.5.apk](releases/v0.4.5/AURA-0.4.5.apk) | Write your own tool descriptions (Tools screen); AIs see them at once; tool search |
+| 0.4.4 | [AURA-0.4.4.apk](releases/v0.4.4/AURA-0.4.4.apk) | Simpler Home and Settings. New tools: speak_text, make_voiceover, media_control, set_alarm, set_timer, flashlight, edit_image, make_post_image, qr_code. The AI waits while you use the phone (OWNER_ACTIVE), stops if the app changes (FOREGROUND_CHANGED), never acts in your AI chat app, re-checks text before Send; agent-screen screenshots no longer black; deep links report screen_changed. |
 | 0.4.3 | [AURA-0.4.3.apk](releases/v0.4.3/AURA-0.4.3.apk) | 'Show AI on my screen' switch on the Booster card. Off (default): the AI works only on its hidden screen and nothing it does touches your screen; its typing no longer steals your keyboard; it never takes an app you are using. On: watch the AI on your screen. |
 | 0.4.2 | [AURA-0.4.2.apk](releases/v0.4.2/AURA-0.4.2.apk) | get_screen_text: exact screen text without screenshots (scroll_pages reads whole pages). Skills: save_skill / run_skill / list_skills replay proven app plans, 14 built-in (YouTube, Instagram, Facebook, X, LinkedIn, Play Store, Maps, Spotify, web). New research tools web_search and wikipedia. |
 | 0.4.1 | [AURA-0.4.1.apk](releases/v0.4.1/AURA-0.4.1.apk) | AURA Booster restarts without Wi-Fi through its own private debugging port (Wi-Fi is needed only once after a phone restart; switch on the Booster card). A stopped Booster restarts by itself within 20 s. After an update the public link keeps its usual address. |
@@ -31,7 +32,7 @@ AURA turns an Android phone into an MCP (Model Context Protocol) server. AI agen
 | 0.1.1 | [AURA-0.1.1.apk](releases/v0.1.1/AURA-0.1.1.apk) | Zero setup: automatic server, agent and public link. |
 | 0.1.0 (preview) | [AURA-0.1.0.apk](releases/v0.1.0/AURA-0.1.0.apk) | First preview |
 
-SHA-256 (0.4.4): `7d76607169e9a2c01324241cfc294549586a13f53169afb1ed35265d0bf18cae`
+SHA-256 (0.4.5): `44443d67b35732cdea175135041c8da81820232b2a98a8e02e1f42b7bd86c14e`
 
 From 0.3.0 on, AURA updates itself from this page (Settings → Updates). Updates must be signed with the same key, or AURA refuses them.
 
