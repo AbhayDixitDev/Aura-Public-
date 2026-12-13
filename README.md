@@ -8,21 +8,21 @@ AURA turns an Android phone into an MCP (Model Context Protocol) server. AI agen
 
 | Version | File | Notes |
 |---|---|---|
-| 0.1.0 (preview) | [AURA-0.1.0.apk](releases/v0.1.0/AURA-0.1.0.apk) | Android 11+, arm64-v8a and x86_64 |
+| **0.1.1 (latest)** | [AURA-0.1.1.apk](releases/v0.1.1/AURA-0.1.1.apk) | Zero setup: automatic server, agent and public link. Installs over 0.1.0. |
+| 0.1.0 (preview) | [AURA-0.1.0.apk](releases/v0.1.0/AURA-0.1.0.apk) | First preview |
 
-SHA-256: `6dabab888d884490e088dd7561c61a2e5342d12883f52fde5c868b9a221e1352`
+SHA-256 (0.1.1): `dd92836750033389bef524a9b543d99a47937730b1b1214855461cc44a45f28f`
 
 > ⚠️ **Preview build.** It compiles and passes automated tests on a computer, but **has not yet been tested on a real phone**. It is signed with a debug key: fine for sideloading, but Android may warn when you install it.
 
-## Install
+## Install (3 steps)
 
-1. Download the APK on your phone and open it. Allow "Install unknown apps" for your browser or file manager if asked.
-2. Open AURA → **Setup → Permission manager** → enable **Accessibility**.
-   If the switch is greyed out ("Restricted setting"): open **App info → ⋮ (top right) → Allow restricted settings**, then try again.
-3. Grant the other permissions you need (notifications, contacts, camera…).
-4. On **Home**, tap **Start**.
-5. **Agents → Add agent**: choose what the AI may do, then copy its URL and key into your AI app. **Test connection** checks that it works.
-6. To reach the phone from anywhere: **Setup → Tunnel configuration** → paste a free ngrok authtoken → **Remote connectivity → Start tunnel**. The tunnel runs inside the app on your phone's own internet. It stops when the phone is offline and reconnects automatically when it's back online.
+1. Download the APK on your phone and open it. Allow "Install unknown apps" if asked.
+2. Open AURA. **That's it for setup**: the MCP server starts, an agent "My AI" is created, and a public `https://` link appears on the Home screen under **Your AI connection link**. Tap **Copy link** and paste it into your AI app as a custom connector / MCP server URL.
+3. Tap **Turn on screen control** and switch AURA on in Accessibility.
+   If the switch is greyed out ("Restricted setting"): **App info → ⋮ (top right) → Allow restricted settings**, then try again.
+
+The link runs on your phone's own internet. No account or token is needed. If the phone goes offline the link stops, and it comes back by itself when you're online again. AURA also restarts after a reboot. Keep the link private: it contains the agent's key.
 
 ## Safety
 
