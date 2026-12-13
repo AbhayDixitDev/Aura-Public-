@@ -8,7 +8,8 @@ AURA turns an Android phone into an MCP (Model Context Protocol) server. AI agen
 
 | Version | File | Notes |
 |---|---|---|
-| **0.4.5 (latest)** | [AURA-0.4.5.apk](releases/v0.4.5/AURA-0.4.5.apk) | Write your own tool descriptions (Tools screen); AIs see them at once; tool search |
+| **0.4.6 (latest)** | [AURA-0.4.6.apk](releases/v0.4.6/AURA-0.4.6.apk) | Make your own tools (Tools > My tools) from a skill, a link or steps; AIs see them at once |
+| 0.4.5 | [AURA-0.4.5.apk](releases/v0.4.5/AURA-0.4.5.apk) | Write your own tool descriptions (Tools screen); AIs see them at once; tool search |
 | 0.4.4 | [AURA-0.4.4.apk](releases/v0.4.4/AURA-0.4.4.apk) | Simpler Home and Settings. New tools: speak_text, make_voiceover, media_control, set_alarm, set_timer, flashlight, edit_image, make_post_image, qr_code. The AI waits while you use the phone (OWNER_ACTIVE), stops if the app changes (FOREGROUND_CHANGED), never acts in your AI chat app, re-checks text before Send; agent-screen screenshots no longer black; deep links report screen_changed. |
 | 0.4.3 | [AURA-0.4.3.apk](releases/v0.4.3/AURA-0.4.3.apk) | 'Show AI on my screen' switch on the Booster card. Off (default): the AI works only on its hidden screen and nothing it does touches your screen; its typing no longer steals your keyboard; it never takes an app you are using. On: watch the AI on your screen. |
 | 0.4.2 | [AURA-0.4.2.apk](releases/v0.4.2/AURA-0.4.2.apk) | get_screen_text: exact screen text without screenshots (scroll_pages reads whole pages). Skills: save_skill / run_skill / list_skills replay proven app plans, 14 built-in (YouTube, Instagram, Facebook, X, LinkedIn, Play Store, Maps, Spotify, web). New research tools web_search and wikipedia. |
@@ -32,7 +33,7 @@ AURA turns an Android phone into an MCP (Model Context Protocol) server. AI agen
 | 0.1.1 | [AURA-0.1.1.apk](releases/v0.1.1/AURA-0.1.1.apk) | Zero setup: automatic server, agent and public link. |
 | 0.1.0 (preview) | [AURA-0.1.0.apk](releases/v0.1.0/AURA-0.1.0.apk) | First preview |
 
-SHA-256 (0.4.5): `44443d67b35732cdea175135041c8da81820232b2a98a8e02e1f42b7bd86c14e`
+SHA-256 (0.4.6): `bbc6b2e7734fd02dc930032e63e4564b7e0866b27a975e0b9fc0b92b47d4908e`
 
 From 0.3.0 on, AURA updates itself from this page (Settings → Updates). Updates must be signed with the same key, or AURA refuses them.
 

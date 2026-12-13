@@ -1,7 +1,7 @@
 {
-  "versionCode": 24,
-  "versionName": "0.4.5",
-  "url": "https://raw.githubusercontent.com/AbhayDixitDev/Aura-Public-/main/releases/v0.4.5/AURA-0.4.5.apk",
-  "sha256": "44443d67b35732cdea175135041c8da81820232b2a98a8e02e1f42b7bd86c14e",
-  "notes": "Write your own tool descriptions: in Settings > Tools, tap a tool, write what it does and when to use it, Save. Connected AIs get it at once. Reset to default restores the original. Also a search box for tools."
+  "versionCode": 25,
+  "versionName": "0.4.6",
+  "url": "https://raw.githubusercontent.com/AbhayDixitDev/Aura-Public-/main/releases/v0.4.6/AURA-0.4.6.apk",
+  "sha256": "bbc6b2e7734fd02dc930032e63e4564b7e0866b27a975e0b9fc0b92b47d4908e",
+  "notes": "Make your own tools: Settings > Tools > My tools > Add a tool. Name it, tell the AI what it does, and start the steps from a skill or a link. AIs see it at once; every step is still checked and asks you like normal."
 }
