@@ -1,7 +1,7 @@
 {
-  "versionCode": 16,
-  "versionName": "0.3.11",
-  "url": "https://raw.githubusercontent.com/AbhayDixitDev/Aura-Public-/main/releases/v0.3.11/AURA-0.3.11.apk",
-  "sha256": "81247b7410b250ce98e128f6d8ab0ac5a57c81a939cfa35bc2cb23d2b64942e9",
-  "notes": "The public link keeps the same address; screen control turns itself back on after AURA was stopped in the background."
+  "versionCode": 17,
+  "versionName": "0.3.12",
+  "url": "https://raw.githubusercontent.com/AbhayDixitDev/Aura-Public-/main/releases/v0.3.12/AURA-0.3.12.apk",
+  "sha256": "aae812def7e279dfb20287e69e9629a16b256b1fabf3ab99ec30c97c5f9e18d6",
+  "notes": "Agent screen keeps working while the phone is locked; the link keeps its address when switching Wi-Fi and mobile data."
 }

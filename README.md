@@ -8,7 +8,8 @@ AURA turns an Android phone into an MCP (Model Context Protocol) server. AI agen
 
 | Version | File | Notes |
 |---|---|---|
-| **0.3.11 (latest)** | [AURA-0.3.11.apk](releases/v0.3.11/AURA-0.3.11.apk) | The public link keeps the same address (if loca.lt hands out a temporary one, AURA switches back within minutes); screen control turns itself back on after Android stopped AURA; "Content Loading…" screens count as loading. |
+| **0.3.12 (latest)** | [AURA-0.3.12.apk](releases/v0.3.12/AURA-0.3.12.apk) | The agent screen wakes itself when the phone locks (apps no longer freeze or show black); the link reconnects to the same address when you switch between Wi-Fi and mobile data. |
+| 0.3.11 | [AURA-0.3.11.apk](releases/v0.3.11/AURA-0.3.11.apk) | The public link keeps the same address (if loca.lt hands out a temporary one, AURA switches back within minutes); screen control turns itself back on after Android stopped AURA; "Content Loading…" screens count as loading. |
 | 0.3.10 | [AURA-0.3.10.apk](releases/v0.3.10/AURA-0.3.10.apk) | New "Let AURA run in the background" card: battery Unrestricted, and a button that opens your phone's Auto-start screen (Infinix/Tecno Phone Master, Xiaomi, Oppo, Vivo, Huawei). AURA Booster also keeps AURA from being put to sleep. |
 | 0.3.9 | [AURA-0.3.9.apk](releases/v0.3.9/AURA-0.3.9.apk) | AURA Booster no longer stops after a few minutes when the phone blocks AURA in the background, and the one-time pairing no longer expires after 7 days. |
 | 0.3.8 | [AURA-0.3.8.apk](releases/v0.3.8/AURA-0.3.8.apk) | AURA Booster starts again and keeps working after an update; "ready" checks and observe ignore the status bar; the public link keeps its address after restarts; tap_text picks the exact word; wait_for_text skips text fields; type_text never guesses a field. |
@@ -24,7 +25,7 @@ AURA turns an Android phone into an MCP (Model Context Protocol) server. AI agen
 | 0.1.1 | [AURA-0.1.1.apk](releases/v0.1.1/AURA-0.1.1.apk) | Zero setup: automatic server, agent and public link. |
 | 0.1.0 (preview) | [AURA-0.1.0.apk](releases/v0.1.0/AURA-0.1.0.apk) | First preview |
 
-SHA-256 (0.3.11): `81247b7410b250ce98e128f6d8ab0ac5a57c81a939cfa35bc2cb23d2b64942e9`
+SHA-256 (0.3.12): `aae812def7e279dfb20287e69e9629a16b256b1fabf3ab99ec30c97c5f9e18d6`
 
 From 0.3.0 on, AURA updates itself from this page (Settings → Updates). Updates must be signed with the same key, or AURA refuses them.
 
