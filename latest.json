@@ -1,7 +1,7 @@
 {
-  "versionCode": 30,
-  "versionName": "0.4.11",
-  "url": "https://raw.githubusercontent.com/AbhayDixitDev/Aura-Public-/main/releases/v0.4.11/AURA-0.4.11.apk",
-  "sha256": "60bd84a3edfd373877d6d006978797df1d86423c57300d733b710ae5cac81440",
-  "notes": "list_media(type='images') now lists photos. compose_image: text box width (width or w) is respected and right/center alignment stays inside the frame; up to 200 layers; gallery photos usable as media:<id>. Upload links explain the write_file fallback when the AI's sandbox can't reach the tunnel."
+  "versionCode": 31,
+  "versionName": "0.4.12",
+  "url": "https://raw.githubusercontent.com/AbhayDixitDev/Aura-Public-/main/releases/v0.4.12/AURA-0.4.12.apk",
+  "sha256": "97fa6aa3654d7ac85af980ee625d94ae7c7ce76bf45324cdd4483392dcbb8908",
+  "notes": "The public link survives phone calls: AURA notices when mobile data is paused during a call and reconnects the moment it resumes. New Booster switch 'Keep the link on during calls' turns on Android's mobile data during calls for dual-SIM phones."
 }
