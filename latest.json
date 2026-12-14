@@ -1,7 +1,7 @@
 {
-  "versionCode": 28,
-  "versionName": "0.4.9",
-  "url": "https://raw.githubusercontent.com/AbhayDixitDev/Aura-Public-/main/releases/v0.4.9/AURA-0.4.9.apk",
-  "sha256": "35a2d738c76d12d6a71fb7383efca46a3de79cf3cf5282a5bfe9a6d22c4c3f30",
-  "notes": "AI-screen fixes: old screenshots can't be used after switching modes; apps already open aren't restarted; taps that changed nothing are retried once; new text boxes accept typing; black frames are waited out; AURA's floating accessibility button no longer sits over apps. Files: downloads folder visible, save_to_gallery so Canva/Instagram can use files. Long calls stay connected on loca.lt."
+  "versionCode": 29,
+  "versionName": "0.4.10",
+  "url": "https://raw.githubusercontent.com/AbhayDixitDev/Aura-Public-/main/releases/v0.4.10/AURA-0.4.10.apk",
+  "sha256": "f782da57b03da57ba05061f838e1d7dac94336f8c7e926b2fc72bd3e223dbafe",
+  "notes": "Every touch happens exactly once (no automatic re-taps). New tools: press_key/type_keys (real keyboard keys), touch (hold, move, lift a finger), receive_file and share_file_link (one-time upload/download links for big files), compose_image (multi-layer designs with fonts and preview), view_image, file_info, share_to_app with several files. Fewer false 'owner is using the phone' stops; apps you have open are not pulled onto the AI screen."
 }
