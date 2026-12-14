@@ -8,7 +8,8 @@ AURA turns an Android phone into an MCP (Model Context Protocol) server. AI agen
 
 | Version | File | Notes |
 |---|---|---|
-| **0.4.12 (latest)** | [AURA-0.4.12.apk](releases/v0.4.12/AURA-0.4.12.apk) | Link stays up through phone calls (reconnects after; data-during-calls switch) |
+| **0.4.13 (latest)** | [AURA-0.4.13.apk](releases/v0.4.13/AURA-0.4.13.apk) | No black apps on the AI screen; asks you before taking over an app you have open; clearer approval prompts with the AI's reason |
+| 0.4.12 | [AURA-0.4.12.apk](releases/v0.4.12/AURA-0.4.12.apk) | Link stays up through phone calls (reconnects after; data-during-calls switch) |
 | 0.4.11 | [AURA-0.4.11.apk](releases/v0.4.11/AURA-0.4.11.apk) | list_media images fix; compose_image text width/right align, 200 layers, gallery photos |
 | 0.4.10 | [AURA-0.4.10.apk](releases/v0.4.10/AURA-0.4.10.apk) | One touch = one action; real key and finger tools; upload/download links for big files; compose_image designer |
 | 0.4.9 | [AURA-0.4.9.apk](releases/v0.4.9/AURA-0.4.9.apk) | AI-screen reliability (taps, typing, screenshots, no restarts); save_to_gallery + downloads folder; long calls stay connected |
@@ -39,7 +40,7 @@ AURA turns an Android phone into an MCP (Model Context Protocol) server. AI agen
 | 0.1.1 | [AURA-0.1.1.apk](releases/v0.1.1/AURA-0.1.1.apk) | Zero setup: automatic server, agent and public link. |
 | 0.1.0 (preview) | [AURA-0.1.0.apk](releases/v0.1.0/AURA-0.1.0.apk) | First preview |
 
-SHA-256 (0.4.12): `97fa6aa3654d7ac85af980ee625d94ae7c7ce76bf45324cdd4483392dcbb8908`
+SHA-256 (0.4.13): `0f99077cf221392a3e3a369d6dce66f851c9481934a1b8d93f6d80476d5224dc`
 
 From 0.3.0 on, AURA updates itself from this page (Settings → Updates). Updates must be signed with the same key, or AURA refuses them.
 

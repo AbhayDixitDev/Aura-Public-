@@ -1,7 +1,7 @@
 {
-  "versionCode": 31,
-  "versionName": "0.4.12",
-  "url": "https://raw.githubusercontent.com/AbhayDixitDev/Aura-Public-/main/releases/v0.4.12/AURA-0.4.12.apk",
-  "sha256": "97fa6aa3654d7ac85af980ee625d94ae7c7ce76bf45324cdd4483392dcbb8908",
-  "notes": "The public link survives phone calls: AURA notices when mobile data is paused during a call and reconnects the moment it resumes. New Booster switch 'Keep the link on during calls' turns on Android's mobile data during calls for dual-SIM phones."
+  "versionCode": 32,
+  "versionName": "0.4.13",
+  "url": "https://raw.githubusercontent.com/AbhayDixitDev/Aura-Public-/main/releases/v0.4.13/AURA-0.4.13.apk",
+  "sha256": "0f99077cf221392a3e3a369d6dce66f851c9481934a1b8d93f6d80476d5224dc",
+  "notes": "Canva and other apps no longer show black on the AI's screen (AURA never opens a second copy of an app). If you have the app open, AURA asks you on the phone whether the AI may take it over. Approval prompts now say plainly what the AI wants to do and the AI's own reason."
 }
