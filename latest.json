@@ -1,7 +1,7 @@
 {
-  "versionCode": 33,
-  "versionName": "0.5.0",
-  "url": "https://raw.githubusercontent.com/AbhayDixitDev/Aura-Public-/main/releases/v0.5.0/AURA-0.5.0.apk",
-  "sha256": "42be8be12dbca0ef04c68a14b9f40dd7b184b031a0bf06ae7cee257ba3ee3164",
-  "notes": "Much faster AI: run_script lets the AI read the screen, decide and tap on the phone in one step. New read_grid reads game boards and number pads, tap_sequence taps many times quickly, and get_screen_text can fill in missing text from the picture. Every action reports how long it took. New installs use the faster Cloudflare link; Home offers a one-tap switch and a same-Wi-Fi link. The app name is no longer reported as the Transsion smart panel."
+  "versionCode": 35,
+  "versionName": "0.5.2",
+  "url": "https://raw.githubusercontent.com/AbhayDixitDev/Aura-Public-/main/releases/v0.5.2/AURA-0.5.2.apk",
+  "sha256": "5a8a710e96d91fb4b5e37a7119368bb6aa1c0ad865316105c8ef142e4f9252ee",
+  "notes": "Games and web pages much faster: links wait for their app (no false FOREGROUND_CHANGED) and can wait for a ready text; shorter, faster waits in scripts; find() reads the pixels when an app shows no text; trace() picks tap or slide by itself (web games that scroll on a slide); slides go in one stroke; a stuck gesture no longer hangs; scripts report their slow calls."
 }

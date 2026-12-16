@@ -8,7 +8,8 @@ AURA turns an Android phone into an MCP (Model Context Protocol) server. AI agen
 
 | Version | File | Notes |
 |---|---|---|
-| **0.5.0 (latest)** | [AURA-0.5.0.apk](releases/v0.5.0/AURA-0.5.0.apk) | Much faster: run_script (read, decide and tap on the phone in one step), read_grid for boards, tap_sequence for quick taps, OCR fill-in for screen text, step timings; Cloudflare link for new installs, one-tap switch and same-Wi-Fi link; real app name instead of the Transsion panel |
+| **0.5.2 (latest)** | [AURA-0.5.2.apk](releases/v0.5.2/AURA-0.5.2.apk) | Faster games and web pages: links wait for their app and a ready text; short, fast waits in scripts; find() falls back to reading pixels; trace() picks tap or slide; one-stroke slides; no hang on a stuck gesture; slow calls reported |
+| 0.5.0 | [AURA-0.5.0.apk](releases/v0.5.0/AURA-0.5.0.apk) | Much faster: run_script (read, decide and tap on the phone in one step), read_grid for boards, tap_sequence for quick taps, OCR fill-in for screen text, step timings; Cloudflare link for new installs, one-tap switch and same-Wi-Fi link; real app name instead of the Transsion panel |
 | 0.4.13 | [AURA-0.4.13.apk](releases/v0.4.13/AURA-0.4.13.apk) | No black apps on the AI screen; asks you before taking over an app you have open; clearer approval prompts with the AI's reason |
 | 0.4.12 | [AURA-0.4.12.apk](releases/v0.4.12/AURA-0.4.12.apk) | Link stays up through phone calls (reconnects after; data-during-calls switch) |
 | 0.4.11 | [AURA-0.4.11.apk](releases/v0.4.11/AURA-0.4.11.apk) | list_media images fix; compose_image text width/right align, 200 layers, gallery photos |
@@ -41,7 +42,7 @@ AURA turns an Android phone into an MCP (Model Context Protocol) server. AI agen
 | 0.1.1 | [AURA-0.1.1.apk](releases/v0.1.1/AURA-0.1.1.apk) | Zero setup: automatic server, agent and public link. |
 | 0.1.0 (preview) | [AURA-0.1.0.apk](releases/v0.1.0/AURA-0.1.0.apk) | First preview |
 
-SHA-256 (0.5.0): `42be8be12dbca0ef04c68a14b9f40dd7b184b031a0bf06ae7cee257ba3ee3164`
+SHA-256 (0.5.2): `5a8a710e96d91fb4b5e37a7119368bb6aa1c0ad865316105c8ef142e4f9252ee`
 
 From 0.3.0 on, AURA updates itself from this page (Settings → Updates). Updates must be signed with the same key, or AURA refuses them.
 
