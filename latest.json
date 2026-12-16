@@ -1,7 +1,7 @@
 {
-  "versionCode": 32,
-  "versionName": "0.4.13",
-  "url": "https://raw.githubusercontent.com/AbhayDixitDev/Aura-Public-/main/releases/v0.4.13/AURA-0.4.13.apk",
-  "sha256": "0f99077cf221392a3e3a369d6dce66f851c9481934a1b8d93f6d80476d5224dc",
-  "notes": "Canva and other apps no longer show black on the AI's screen (AURA never opens a second copy of an app). If you have the app open, AURA asks you on the phone whether the AI may take it over. Approval prompts now say plainly what the AI wants to do and the AI's own reason."
+  "versionCode": 33,
+  "versionName": "0.5.0",
+  "url": "https://raw.githubusercontent.com/AbhayDixitDev/Aura-Public-/main/releases/v0.5.0/AURA-0.5.0.apk",
+  "sha256": "42be8be12dbca0ef04c68a14b9f40dd7b184b031a0bf06ae7cee257ba3ee3164",
+  "notes": "Much faster AI: run_script lets the AI read the screen, decide and tap on the phone in one step. New read_grid reads game boards and number pads, tap_sequence taps many times quickly, and get_screen_text can fill in missing text from the picture. Every action reports how long it took. New installs use the faster Cloudflare link; Home offers a one-tap switch and a same-Wi-Fi link. The app name is no longer reported as the Transsion smart panel."
 }
