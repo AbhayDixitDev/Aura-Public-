@@ -1,7 +1,7 @@
 {
-  "versionCode": 38,
-  "versionName": "0.5.5",
-  "url": "https://raw.githubusercontent.com/AbhayDixitDev/Aura-Public-/main/releases/v0.5.5/AURA-0.5.5.apk",
-  "sha256": "812b6321c0a7a41db770b61dce96f130afb63863ccceae74ab07f98f3f2191c7",
-  "notes": "One switch for approval pop-ups (Setup > Security > Approval pop-ups): off lets the AI carry on without asking, including taking over an app you have open. Payments, UPI links and sending messages, posts or calls still always ask. The 'Allow for 10 minutes' button is gone. Includes 0.5.4: Claude connects again on the automatic loca.lt link."
+  "versionCode": 39,
+  "versionName": "0.5.6",
+  "url": "https://raw.githubusercontent.com/AbhayDixitDev/Aura-Public-/main/releases/v0.5.6/AURA-0.5.6.apk",
+  "sha256": "f8d4a39f96f293955a1a2b5aba5f20c4536233c0ab9a6e590581b902cecebd04",
+  "notes": "Faster games: open_and_run opens a link, waits until the board is really ready (ready texts, not_present, ready_grid) and plays at once, then returns the result screen and timings. Cells by [row, col] (space='grid'), many drags in one call, boards found from pixels and from 'Row 1, column 2' labels (with path steps), tap_text picks the visible match, scroll no longer touches game boards, skills take a whole solution as input. Approval pop-ups switch from 0.5.5 included."
 }
