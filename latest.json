@@ -1,7 +1,7 @@
 {
-  "versionCode": 37,
-  "versionName": "0.5.4",
-  "url": "https://raw.githubusercontent.com/AbhayDixitDev/Aura-Public-/main/releases/v0.5.4/AURA-0.5.4.apk",
-  "sha256": "6bb783505aba528ba6064929361a40114b3fb473995e55dda84e4744885e067c",
-  "notes": "Claude can connect again: Cloudflare's free trycloudflare.com links block Claude's connector (403, 'Couldn't start sign-in'), so AURA goes back to the automatic loca.lt link. Copy the link again from AURA's home screen into Claude."
+  "versionCode": 38,
+  "versionName": "0.5.5",
+  "url": "https://raw.githubusercontent.com/AbhayDixitDev/Aura-Public-/main/releases/v0.5.5/AURA-0.5.5.apk",
+  "sha256": "812b6321c0a7a41db770b61dce96f130afb63863ccceae74ab07f98f3f2191c7",
+  "notes": "One switch for approval pop-ups (Setup > Security > Approval pop-ups): off lets the AI carry on without asking, including taking over an app you have open. Payments, UPI links and sending messages, posts or calls still always ask. The 'Allow for 10 minutes' button is gone. Includes 0.5.4: Claude connects again on the automatic loca.lt link."
 }

@@ -8,7 +8,8 @@ AURA turns an Android phone into an MCP (Model Context Protocol) server. AI agen
 
 | Version | File | Notes |
 |---|---|---|
-| **0.5.4 (latest)** | [AURA-0.5.4.apk](releases/v0.5.4/AURA-0.5.4.apk) | Claude connects again: back to the loca.lt link (Cloudflare quick links block Claude) |
+| **0.5.5 (latest)** | [AURA-0.5.5.apk](releases/v0.5.5/AURA-0.5.5.apk) | Approval pop-ups on/off switch; no 'allow for 10 minutes' |
+| 0.5.4 | [AURA-0.5.4.apk](releases/v0.5.4/AURA-0.5.4.apk) | Claude connects again: back to the loca.lt link (Cloudflare quick links block Claude) |
 | 0.5.3 | [AURA-0.5.3.apk](releases/v0.5.3/AURA-0.5.3.apk) | Apps connect again: phones that had a loca.lt link get that same link back |
 | 0.5.2 | [AURA-0.5.2.apk](releases/v0.5.2/AURA-0.5.2.apk) | Faster games and web pages: links wait for their app and a ready text; short, fast waits in scripts; find() falls back to reading pixels; trace() picks tap or slide; one-stroke slides; no hang on a stuck gesture; slow calls reported |
 | 0.5.0 | [AURA-0.5.0.apk](releases/v0.5.0/AURA-0.5.0.apk) | Much faster: run_script (read, decide and tap on the phone in one step), read_grid for boards, tap_sequence for quick taps, OCR fill-in for screen text, step timings; Cloudflare link for new installs, one-tap switch and same-Wi-Fi link; real app name instead of the Transsion panel |
@@ -44,7 +45,7 @@ AURA turns an Android phone into an MCP (Model Context Protocol) server. AI agen
 | 0.1.1 | [AURA-0.1.1.apk](releases/v0.1.1/AURA-0.1.1.apk) | Zero setup: automatic server, agent and public link. |
 | 0.1.0 (preview) | [AURA-0.1.0.apk](releases/v0.1.0/AURA-0.1.0.apk) | First preview |
 
-SHA-256 (0.5.4): `6bb783505aba528ba6064929361a40114b3fb473995e55dda84e4744885e067c`
+SHA-256 (0.5.5): `812b6321c0a7a41db770b61dce96f130afb63863ccceae74ab07f98f3f2191c7`
 
 From 0.3.0 on, AURA updates itself from this page (Settings → Updates). Updates must be signed with the same key, or AURA refuses them.
 
