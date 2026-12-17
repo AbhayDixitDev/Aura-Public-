@@ -1,7 +1,7 @@
 {
-  "versionCode": 36,
-  "versionName": "0.5.3",
-  "url": "https://raw.githubusercontent.com/AbhayDixitDev/Aura-Public-/main/releases/v0.5.3/AURA-0.5.3.apk",
-  "sha256": "32f294ecf5a8f7518b4cb69805bb90b3de87f824a281ad6dfbd4c867ff23749b",
-  "notes": "Fixes apps not connecting after 0.5.0: phones that had a loca.lt link are put back on that same link, so Claude and other apps connect again without changes. The Cloudflare fast link stays available in Setup if you choose it."
+  "versionCode": 37,
+  "versionName": "0.5.4",
+  "url": "https://raw.githubusercontent.com/AbhayDixitDev/Aura-Public-/main/releases/v0.5.4/AURA-0.5.4.apk",
+  "sha256": "6bb783505aba528ba6064929361a40114b3fb473995e55dda84e4744885e067c",
+  "notes": "Claude can connect again: Cloudflare's free trycloudflare.com links block Claude's connector (403, 'Couldn't start sign-in'), so AURA goes back to the automatic loca.lt link. Copy the link again from AURA's home screen into Claude."
 }
