@@ -1,7 +1,7 @@
 {
-  "versionCode": 41,
-  "versionName": "0.5.8",
-  "url": "https://raw.githubusercontent.com/AbhayDixitDev/Aura-Public-/main/releases/v0.5.8/AURA-0.5.8.apk",
-  "sha256": "37238109cd49bdaab9461f4bff085efa31727b22168d303c9f8003d0ed646d43",
-  "notes": "Clearer link errors: says when the free loca.lt relay is down for everyone, and when the phone (or a VPN like Tailscale) cannot look it up. ngrok removed (0.5.7); game speed-ups (0.5.6)."
+  "versionCode": 42,
+  "versionName": "0.5.9",
+  "url": "https://raw.githubusercontent.com/AbhayDixitDev/Aura-Public-/main/releases/v0.5.9/AURA-0.5.9.apk",
+  "sha256": "9ddf1ed3d820ea0bee61d89a9ad1104ee0a17cae6147768af9e21f84100f7f70",
+  "notes": "The home screen now says why the link is not up yet (for example: the free loca.lt relay is down for everyone), instead of only 'Creating your public link'."
 }
