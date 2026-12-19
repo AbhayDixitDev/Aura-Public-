@@ -1,7 +1,7 @@
 {
-  "versionCode": 40,
-  "versionName": "0.5.7",
-  "url": "https://raw.githubusercontent.com/AbhayDixitDev/Aura-Public-/main/releases/v0.5.7/AURA-0.5.7.apk",
-  "sha256": "e1645c206aa1b0e426a793409c0e16bb9873bb0d99fdde4c25c0f63dbc3f2ef2",
-  "notes": "ngrok removed: phones that used it go back to the automatic link and the saved ngrok token is deleted. Clear Tailscale steps (for AI apps on your own computer; Claude web and phone app need the automatic link). Includes 0.5.6 game speed-ups."
+  "versionCode": 41,
+  "versionName": "0.5.8",
+  "url": "https://raw.githubusercontent.com/AbhayDixitDev/Aura-Public-/main/releases/v0.5.8/AURA-0.5.8.apk",
+  "sha256": "37238109cd49bdaab9461f4bff085efa31727b22168d303c9f8003d0ed646d43",
+  "notes": "Clearer link errors: says when the free loca.lt relay is down for everyone, and when the phone (or a VPN like Tailscale) cannot look it up. ngrok removed (0.5.7); game speed-ups (0.5.6)."
 }
