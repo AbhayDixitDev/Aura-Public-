@@ -8,7 +8,8 @@ AURA turns an Android phone into an MCP (Model Context Protocol) server. AI agen
 
 | Version | File | Notes |
 |---|---|---|
-| **0.5.9 (latest)** | [AURA-0.5.9.apk](releases/v0.5.9/AURA-0.5.9.apk) | Home screen shows why the link is not up yet |
+| **0.6.0 (latest)** | [AURA-0.6.0.apk](releases/v0.6.0/AURA-0.6.0.apk) | localhost.run link (fast, free, no account) next to loca.lt |
+| 0.5.9 | [AURA-0.5.9.apk](releases/v0.5.9/AURA-0.5.9.apk) | Home screen shows why the link is not up yet |
 | 0.5.8 | [AURA-0.5.8.apk](releases/v0.5.8/AURA-0.5.8.apk) | Clear link errors (relay down / VPN DNS) |
 | 0.5.7 | [AURA-0.5.7.apk](releases/v0.5.7/AURA-0.5.7.apk) | ngrok removed; clear Tailscale steps |
 | 0.5.6 | [AURA-0.5.6.apk](releases/v0.5.6/AURA-0.5.6.apk) | Games: open_and_run, real ready checks, cells by row/col, batch drags, better board finding, visible-only tap_text, safe scroll, skills with solution input |
@@ -49,7 +50,7 @@ AURA turns an Android phone into an MCP (Model Context Protocol) server. AI agen
 | 0.1.1 | [AURA-0.1.1.apk](releases/v0.1.1/AURA-0.1.1.apk) | Zero setup: automatic server, agent and public link. |
 | 0.1.0 (preview) | [AURA-0.1.0.apk](releases/v0.1.0/AURA-0.1.0.apk) | First preview |
 
-SHA-256 (0.5.9): `9ddf1ed3d820ea0bee61d89a9ad1104ee0a17cae6147768af9e21f84100f7f70`
+SHA-256 (0.6.0): `3ca7a084e242cce3dae4c4bbfbec85b7a597754a6b8b9c121af39f65f19f42b7`
 
 From 0.3.0 on, AURA updates itself from this page (Settings → Updates). Updates must be signed with the same key, or AURA refuses them.
 

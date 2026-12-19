@@ -1,7 +1,7 @@
 {
-  "versionCode": 42,
-  "versionName": "0.5.9",
-  "url": "https://raw.githubusercontent.com/AbhayDixitDev/Aura-Public-/main/releases/v0.5.9/AURA-0.5.9.apk",
-  "sha256": "9ddf1ed3d820ea0bee61d89a9ad1104ee0a17cae6147768af9e21f84100f7f70",
-  "notes": "The home screen now says why the link is not up yet (for example: the free loca.lt relay is down for everyone), instead of only 'Creating your public link'."
+  "versionCode": 43,
+  "versionName": "0.6.0",
+  "url": "https://raw.githubusercontent.com/AbhayDixitDev/Aura-Public-/main/releases/v0.6.0/AURA-0.6.0.apk",
+  "sha256": "3ca7a084e242cce3dae4c4bbfbec85b7a597754a6b8b9c121af39f65f19f42b7",
+  "notes": "New link type: localhost.run (fast, free, no account, works with Claude). Choose it in Setup > Link providers, or tap 'Use localhost.run' on Home when loca.lt is down. Its address changes now and then: copy the new link into your AI app. Switch back to Automatic (loca.lt) any time."
 }
