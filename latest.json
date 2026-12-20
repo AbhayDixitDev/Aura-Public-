@@ -1,7 +1,7 @@
 {
-  "versionCode": 43,
-  "versionName": "0.6.0",
-  "url": "https://raw.githubusercontent.com/AbhayDixitDev/Aura-Public-/main/releases/v0.6.0/AURA-0.6.0.apk",
-  "sha256": "3ca7a084e242cce3dae4c4bbfbec85b7a597754a6b8b9c121af39f65f19f42b7",
-  "notes": "New link type: localhost.run (fast, free, no account, works with Claude). Choose it in Setup > Link providers, or tap 'Use localhost.run' on Home when loca.lt is down. Its address changes now and then: copy the new link into your AI app. Switch back to Automatic (loca.lt) any time."
+  "versionCode": 44,
+  "versionName": "0.6.1",
+  "url": "https://raw.githubusercontent.com/AbhayDixitDev/Aura-Public-/main/releases/v0.6.1/AURA-0.6.1.apk",
+  "sha256": "66cd93a0ab54a98a103f2d55801bf9818a53218d69f62d3c2c23b6b432815710",
+  "notes": "The localhost.run link no longer drops every time the phone reports a small network change (common on dual-SIM phones and with Bluetooth on): a working link is kept, a dead one is found within about 30 seconds."
 }
